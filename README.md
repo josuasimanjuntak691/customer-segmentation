@@ -2,7 +2,7 @@
 
 Mengelompokkan 5.839 pelanggan toko online asal Inggris berdasarkan perilaku belanja, supaya strategi marketing bisa tepat sasaran.
 
-**Coba aplikasinya:** [LINK-APLIKASI](LINK-APLIKASI)
+**Coba aplikasinya:** [LINK-APLIKASI](https://customer-segmentation-tp6xjw6un3ou3h3wz63rqp.streamlit.app/)
 
 ## Latar Belakang
 Tidak semua pelanggan sama nilainya. Perusahaan perlu tahu siapa pelanggan terbaiknya, siapa yang mulai menghilang, dan siapa yang baru, agar promo, program loyalitas, dan win-back campaign tidak salah sasaran.
